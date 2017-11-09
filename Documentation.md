@@ -1,5 +1,9 @@
 ## Welcome to the pos-dm107 wiki!
 ### Slim project documentation:
+### Basic Auth
+| username       |      password    | 
+| ------------- |:-------------:| 
+| user     | s3cret |
 ### /entrega
 | POST        |  /entrega         | 
 | ------------- |:-------------:| 
