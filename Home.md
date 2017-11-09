@@ -1,3 +1,40 @@
-# Welcome to the pos-dm107 wiki!
+## Welcome to the pos-dm107 wiki!
+### Slim project documentation:
+### /entrega
+| POST        |  /entrega         | 
+| ------------- |:-------------:| 
+| Response ok:     | Entrega criada com sucesso! |
 
+**Body:**
+```
+{
+	"num_pedido": "Naoo",
+	"recebedor_nome": "1212312",
+	"recebedor_cpf": "1231233123",
+	"client_id": "5",
+	"data_entrega": "10/11/2017"
+}
+```
 
+### /entrega
+| PUT        |  /entrega/{id}         | 
+| ------------- |:-------------:| 
+| id     | id to change |
+| Response ok:     | Entrega editada com sucesso! |
+
+**Body:**
+```
+{
+	"num_pedido": "Naoo",
+	"recebedor_nome": "1212312",
+	"recebedor_cpf": "1231233123",
+	"client_id": "5",
+	"data_entrega": "10/11/2017"
+}
+```
+
+### /entrega
+| DELETE        |  /entrega/{id}         | 
+| ------------- |:-------------:| 
+| id     | id to change |
+| Response ok:     | Entrega DELETADA com sucesso! |
